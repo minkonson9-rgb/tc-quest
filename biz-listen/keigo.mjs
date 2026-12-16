@@ -1,8 +1,8 @@
 // Original listening exercises. Roles are explicit so register questions have one answer.
 export const KEIGO_CATEGORIES = [
-  {id:'keigo-uchi',name:'경어 · 사내와 사외',description:'같은 상사도 말하는 상대가 바뀌면 표현이 달라져요'},
-  {id:'keigo-direction',name:'경어 · 행동과 높임 방향',description:'누가 보고, 묻고, 가져가는지 귀로 구별해요'},
-  {id:'keigo-benefit',name:'경어 · 수수와 복합 표현',description:'いただく·くださる·丁重語와 여러 주체가 섞인 대화'}
+  {id:'keigo-uchi',name:'敬語 · 社内と社外',description:'同じ上司でも、話す相手が変わると表現が変わります'},
+  {id:'keigo-direction',name:'敬語 · 動作と敬意の方向',description:'誰が見て、尋ねて、持っていくのかを耳で聞き分けます'},
+  {id:'keigo-benefit',name:'敬語 · 授受と複合表現',description:'いただく・くださる・丁重語と、複数の主体が混ざる会話'}
 ];
 const wrong=(text,why)=>({text,why});
 const role=(actor,listener,target,form)=>({actor,listener,target,form});
