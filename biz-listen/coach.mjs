@@ -1,4 +1,4 @@
-import {AUDIENCES,PROMPTS,VERDICTS,newDraft,normalizeCoach,normalizeDraft,hasWork,saveEntry,buildPrompt,validateFeedback} from './coach-core.mjs';
+import {AUDIENCES,PROMPTS,VERDICTS,newDraft,normalizeCoach,normalizeDraft,hasWork,saveEntry,buildPrompt,validateFeedback} from './coach-core.mjs?v=ja1';
 import {COACH_SERVICE} from './coach-config.mjs';
 const KEY='kiku-coach-v1';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

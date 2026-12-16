@@ -1,4 +1,4 @@
-import {KEIGO_CATEGORIES} from './keigo.mjs?v=keigo1';
+import {KEIGO_CATEGORIES} from './keigo.mjs?v=ja1';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 export function keigoRelations(scene,kind){

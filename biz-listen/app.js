@@ -1,10 +1,10 @@
-import {keigoLanding,keigoRelations} from './keigo-ui.mjs?v=keigo1';
-import {createCoach} from './coach.mjs?v=coach1';
-import {SCENES,CATEGORIES} from './data.mjs?v=keigo1';
+import {keigoLanding,keigoRelations} from './keigo-ui.mjs?v=ja1';
+import {createCoach} from './coach.mjs?v=ja1';
+import {SCENES,CATEGORIES} from './data.mjs?v=ja1';
 import {AUDIO as BASE_AUDIO} from './audio.mjs';
-import {KEIGO_AUDIO} from './keigo-audio.mjs?v=keigo1';
+import {KEIGO_AUDIO} from './keigo-audio.mjs?v=ja1';
 const AUDIO={...BASE_AUDIO,...KEIGO_AUDIO};
-import {LEVELS,DAY,shuffle,makeQuestions,fresh,normalize,record,eligible,pick,grade,day,streak} from './core.mjs?v=keigo1';
+import {LEVELS,DAY,shuffle,makeQuestions,fresh,normalize,record,eligible,pick,grade,day,streak} from './core.mjs?v=ja1';
 const paths={home:'M3 10 12 3l9 7M5 9v12h5v-7h4v7h5V9',spark:'m12 3 2.6 6.4L21 12l-6.4 2.6L12 21l-2.6-6.4L3 12l6.4-2.6L12 3M20 2v4M18 4h4',book:'M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z',repeat:'M20 7H7a4 4 0 0 0-4 4M17 3l4 4-4 4M4 17h13a4 4 0 0 0 4-4M7 13l-4 4 4 4',chart:'M4 3v18h17M8 17v-5M13 17V7M18 17v-8',wave:'M3 14h4l3-8 4 13 3-9h4',shield:'m12 3 8 3v5c0 5-4 8-8 10-4-2-8-5-8-10V6ZM8 12l3 3 5-5',settings:'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM10 3h4l1 3 3-1 2 3-2 3 2 3-2 3-3-1-1 3h-4l-1-3-3 1-2-3 2-3-2-3 2-3 3 1Z',arrow:'M4 12h16M14 6l6 6-6 6','arrow-up-right':'M6 18 18 6M6 6h12v12',calendar:'M4 5h16v16H4ZM8 3v4M16 3v4M4 10h16',fire:'M13 3c2 6-3 6-1 10 1-2 3-3 4-3 5 5 3 11-4 11-7 0-10-7-5-12 0 4 2 4 2 4 0-5 3-6 4-10Z',target:'M12 3a9 9 0 1 0 9 9M12 7a5 5 0 1 0 5 5M12 12l8-8M16 4h4v4',headphones:'M4 14v-3a8 8 0 0 1 16 0v3M4 12h3v8H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2ZM20 12h-3v8h3a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2Z',sound:'m4 9 5 0 5-4v14l-5-4H4ZM17 8c3 2 3 6 0 8M20 5c5 4 5 10 0 14',play:'m8 4 12 8-12 8Z',star:'m12 3 2.8 5.8 6.4.9-4.6 4.5 1.1 6.3-5.7-3-5.7 3 1.1-6.3-4.6-4.5 6.4-.9Z',check:'m5 12 4 4L20 5',close:'m6 6 12 12M18 6 6 18',search:'M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14ZM15 15l6 6',plus:'M12 4v16M4 12h16',chevron:'m9 5 7 7-7 7',bulb:'M9 18h6M10 21h4M8 14a6 6 0 1 1 8 0l-1 3H9Z',download:'M12 3v12M7 10l5 5 5-5M4 16v5h16v-5',upload:'M12 16V4M7 9l5-5 5 5M4 16v5h16v-5',clock:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18ZM12 7v6h4',trophy:'M7 3h10v7a5 5 0 0 1-10 0ZM7 5H3v3a4 4 0 0 0 4 4M17 5h4v3a4 4 0 0 1-4 4M12 15v6M8 21h8',mic:'M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0ZM5 10v2a7 7 0 0 0 14 0v-2M12 19v3M9 22h6',info:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18ZM12 11v6M12 7v1'};
 const $=s=>document.querySelector(s),KEY='kiku-lab-v1',QUESTIONS=makeQuestions(SCENES);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
