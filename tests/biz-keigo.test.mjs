@@ -66,8 +66,8 @@ test('all new listening prompts, models and distractors have valid prebuilt audi
 
 test('relationship feedback distinguishes action, listener and honor target without exposing it before answering',()=>{
   const s=KEIGO_SCENES.find(s=>s.id==='biz-089');
-  assert.match(keigoRelations(s,'meaning'),/말하는 사원인 나/);
-  assert.match(keigoRelations(s,'reply'),/자료를 직접 가져가는 부장/);
+  assert.match(keigoRelations(s,'meaning'),/話している社員である私/);
+  assert.match(keigoRelations(s,'reply'),/資料を自分で持っていく部長/);
   const landing=keigoLanding(SCENES,questions,{});
   assert.match(landing,/data-mode="keigo-reply"/);
   assert.match(landing,/data-mode="keigo-meaning"/);
